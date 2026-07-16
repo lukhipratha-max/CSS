@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.container{
+    height:500px ;
+    width: 500px;
+    border: 2px solid black;
+    margin: auto;
+    border-radius:20px ;
+}
+
+.box{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    margin: auto;
+    border-radius: 20px;
+    margin-top: 40px;
+    background-color: brown;
+}
+
+.box:hover{
+    transform:scale(1.5);
+    transform: rotate(45deg);
+    transform: skew(50deg);
+    
+}
