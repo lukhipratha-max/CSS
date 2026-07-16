@@ -1,0 +1,28 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.block{
+    height: 300px;
+    width: 300px;
+    border: 2px solid black;
+
+}
+
+.inline{
+    height: 300px;
+    width: 300px;
+    border: 2px solid black;
+    display: inline;
+
+}
+
+.inline block{
+    height: 300px;
+    width: 300px;
+    border: 2px solid black;
+    display: inline block;
+
+}

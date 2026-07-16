@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box{
+    height: 500px;
+    width: 500px;
+    margin: auto;
+    border: 2px solid black;
+    background-color: rgba(96, 54, 2, 0.623);
+}
+
+.box:hover{
+    background-color:rgb(60, 159, 85)
+}
+
+.input:focus{
+    background-color: lightpink;
+    border: 1px solid black;
+}
