@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    height: 800px;
+    width: 800px;
+    border: 2px solid black;
+    display: flex;
+    justify-content:space-between;
+    flex-wrap: wrap;
+    align-items: top;
+    flex-flow: row wrap;
+}
+
+.box{
+    height: 70px;
+    width: 70px;
+    border: 2px solid black;
+
+    
+}
+    
+#box 5{
+    order: 7;
+}
