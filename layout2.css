@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    height:800px;
+    width: 800px;
+    margin: 10px auto;
+    display: grid;
+    border: 2px solid black;
+    grid-template-columns: repeat(4,1fr);
+    padding: 10px;
+    gap: 10px;
+}
+
+.box{
+    border: 1px solid black;
+}
+
+#box-1{
+    background-color: rgb(61, 150, 61);
+    grid-column: 1/-1;
+}
+
+#box-2{
+    background-color: pink;
+    grid-row: 2/4;
+}
+
+#box-3{
+    background-color: aqua;
+    grid-column: 2/4;
+    grid-row: 2/4;
+}
+
+#box-4{
+    background-color: lightgreen;
+    grid-row: 2/4;
+}
+
+#box-5{
+    background-color: lightsalmon;
+    grid-column: 1/-1;
+}
